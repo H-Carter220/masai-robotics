@@ -863,19 +863,52 @@ document.addEventListener('DOMContentLoaded', () => {
     chip.addEventListener('click', () => chip.classList.toggle('active'));
   });
   if (form) {
-    form.addEventListener('submit', (e) => {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const rawName = new FormData(form).get('name');
-      formFeedback.classList.remove('hidden');
-      formFeedback.style.display = 'block';
-      if (currentLang === 'en') {
-        const guest = rawName || 'Valued Guest';
-        formFeedback.textContent = `Thank you, ${guest}! Your MasAI Robotics live session request is confirmed. Our product engineer will contact you shortly to arrange your 1-on-1 demonstration and send the Technical & Functional Whitepaper.`;
-      } else {
-        const guest = rawName || '贵宾';
-        formFeedback.textContent = `尊贵的 ${guest}，您的 MasAI 轻松手真机体验预约已确认！专属产品工程师将尽快为您安排 1 对 1 实机演示，并同步发送《产品功能与技术白皮书》。`;
+      const fd = new FormData(form);
+      const rawName = String(fd.get('name') || '').trim();
+      const rawPhone = String(fd.get('phone') || '').trim();
+      const rawCity = String(fd.get('city') || '').trim();
+      const rawSeries = String(fd.get('series') || '').trim();
+      const selectedInterests = Array.from(form.querySelectorAll('.intent-chip.active')).map((el) => el.textContent.trim());
+
+      const submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn) submitBtn.disabled = true;
+
+      try {
+        const resp = await fetch('/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: rawName,
+            contact: rawPhone,
+            city: rawCity,
+            series: rawSeries,
+            interests: selectedInterests,
+            lang: currentLang,
+          }),
+        });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+
+        formFeedback.classList.remove('hidden');
+        formFeedback.style.display = 'block';
+        if (currentLang === 'en') {
+          const guest = rawName || 'Valued Guest';
+          formFeedback.textContent = `Thank you, ${guest}! Your live session inquiry has been sent directly to our team. A product specialist will contact you shortly to arrange your demonstration.`;
+        } else {
+          const guest = rawName || '贵宾';
+          formFeedback.textContent = `尊贵的 ${guest}，您的预约留言已提交成功！我们的产品团队已收到邮件通知，将尽快与您联系安排 1 对 1 实机演示。`;
+        }
+        form.reset();
+      } catch (_) {
+        formFeedback.classList.remove('hidden');
+        formFeedback.style.display = 'block';
+        formFeedback.textContent = currentLang === 'en'
+          ? 'Unable to submit right now. Please check your connection or email us directly at carter@dolphingo.ai.'
+          : '当前网络提交异常，请稍后重试或直接发邮件联系 carter@dolphingo.ai。';
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
       }
-      form.reset();
     });
   }
 
