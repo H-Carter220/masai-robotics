@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MasAI Robotics — Embodied AI Physiotherapy Robot | Technology &amp; Outcomes</title>
+  <meta name="description" content="Discover MasAI Robotics: binocular 3D infrared thermography, high-resolution visuotactile sensing, a 6-DOF compliant arm, 8 quick-swap energy effectors, and verified rehabilitation outcomes." />
+  <meta name="theme-color" content="#F5EFE6" />
+  <link rel="alternate" hreflang="zh-CN" href="?lang=zh" />
+  <link rel="alternate" hreflang="en" href="?lang=en" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23201814'/%3E%3Ccircle cx='16' cy='10' r='3' fill='%23D6B289'/%3E%3Cpath d='M8 17c0 5 3.6 8 8 8.5 4.4-.5 8-3.5 8-8.5' fill='none' stroke='%23D6B289' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- OpenGraph & Social Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MasAI Robotics — Embodied AI Physiotherapy Robot" />
+  <meta property="og:description" content="360° interactive exploration of embodied AI physiotherapy: 6-DOF compliant force-control arm × 8 quick-swap physical energy effectors × verified rehabilitation outcomes." />
+  <meta property="og:image" content="./public/assets/sanctuary-interior.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Editorial & Engineering Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500;600&family=Noto+Serif+SC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind v4 + Custom Sanctuary Design Tokens -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="./styles/main.css" />
+
+  <!-- Pure Product & Functional JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "MasAI 轻松手 (MasAI Robotics)",
+        "description": "专注具身智能理疗机器人与 MAS 超级健康智能体系统研发的创新科技品牌。"
+      },
+      {
+        "@type": "Product",
+        "name": "MasAI 轻松手具身智能理疗机器人",
+        "description": "融合双目 3D 深度视觉红外热成像、高分辨仿生视触觉传感、六轴柔顺力控机械臂与八大快换物理能量模块的智能理疗机器人。",
+        "brand": { "@type": "Brand", "name": "MasAI Robotics" },
+        "category": "Embodied AI Wellness & Physiotherapy Robotics"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Subtle SVG Film Grain Overlay -->
+  <svg aria-hidden="true" class="pointer-events-none fixed inset-0 z-50 h-full w-full opacity-[0.028] mix-blend-multiply">
+    <filter id="sanctuary-grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#sanctuary-grain)" />
+  </svg>
+
+  <!-- Floating Architectural Glass Header -->
+  <header id="site-header" class="site-header">
+    <a href="#top" class="flex items-center gap-2.5 text-inherit no-underline shrink-0">
+      <span class="flex h-9 w-9 items-center justify-center rounded-full border border-current/20 bg-[#201814] text-[#f6f1ea]">
+        <svg width="20" height="20" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="9.5" r="3" fill="#D6B289" />
+          <path d="M10.5 15.5C12.2 13.8 14 13.2 16 15.2C18 13.2 19.8 13.8 21.5 15.5" stroke="#F6F1EA" stroke-width="2" stroke-linecap="round"/>
+          <path d="M7.5 16.5C7.5 21.8 11.2 25 16 25.5C20.8 25 24.5 21.8 24.5 16.5" stroke="#D6B289" stroke-width="2.1" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <div class="leading-none flex items-center">
+        <span class="font-semibold tracking-tight text-base">MasAI</span>
+        <span class="serif-display text-base ml-1.5" data-zh="轻松手">Robotics</span>
+        <span class="mono-tag hidden xl:inline-block ml-2 px-2 py-0.5 rounded-full border border-current/15 text-[10px] opacity-75">GEN III</span>
+      </div>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary Navigation" data-zh-aria="主导航">
+      <a href="#perception" class="nav-link" data-zh="01 具身感知">01 Perception</a>
+      <a href="#dual-energy" class="nav-link" data-zh="02 双效能量">02 Dual Energy</a>
+      <a href="#modules" class="nav-link" data-zh="03 八维探头">03 8 Effectors</a>
+      <a href="#outcomes" class="nav-link" data-zh="04 康复实证">04 Outcomes</a>
+      <a href="#lineup" class="nav-link" data-zh="05 四大系列">05 Series</a>
+      <a href="#specs" class="nav-link" data-zh="06 技术规格">06 Specs</a>
+    </nav>
+
+    <div class="flex items-center gap-2 shrink-0">
+      <!-- Bilingual Toggle: 中 / EN -->
+      <div class="lang-switch" role="group" aria-label="Language Switcher" data-zh-aria="语言切换">
+        <button type="button" class="lang-btn active" data-lang-switch="en">EN</button>
+        <button type="button" class="lang-btn" data-lang-switch="zh">中</button>
+      </div>
+
+      <button type="button" data-open-video class="hidden 2xl:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-current/20 text-xs font-medium whitespace-nowrap cursor-pointer bg-transparent text-inherit hover:opacity-80">
+        <span class="inline-block w-2 h-2 rounded-full bg-[#b5422c]"></span>
+        <span data-zh="真机实拍">Live Film</span>
+      </button>
+      <a href="#experience" class="btn-primary btn-primary-nav magnetic-btn !py-2 !px-3.5 !text-xs" data-zh="预约真机体验 →">Book Demo →</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =====================================================================
+         HERO SECTION: Symmetrical Grid × 360° Calibrated Interactive Stage
+         ===================================================================== -->
+    <section class="hero-section">
+      <div class="arch-grid-lines" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+
+      <div class="hero-main-wrap">
+        <div class="container-arch hero-grid">
+          <!-- Left Column: Pure Robot & Function Narrative -->
+          <div class="py-3">
+            <div class="hero-reveal-item inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-[#201814]/15 bg-white/65 backdrop-blur-sm">
+              <span class="h-2 w-2 rounded-full bg-[#b5422c]"></span>
+              <span class="mono-tag text-[#5c4e45]" data-zh="MAS SUPER-AGENT · 具身智能理疗机器人">MAS SUPER-AGENT · EMBODIED AI PHYSIOTHERAPY ROBOT</span>
+            </div>
+
+            <h1 class="hero-headline serif-display hero-reveal-item">
+              <span class="line-mask" data-zh="把千锤百炼的手法，">Masterful Human Touch,</span>
+              <span class="line-mask" data-zh-html="进化为&lt;span class=&quot;text-[#b5422c]&quot;&gt;懂身体">Evolved into <span class="text-[#b5422c]">Body-Aware</span> AI.</span>的算法。</span>
+            </h1>
+
+            <p class="hero-reveal-item text-[1.01rem] text-[#5c4e45] max-w-xl leading-relaxed mb-7" data-zh-html="&lt;strong class=&quot;text-[#201814] font-medium&quot;&gt;MasAI 轻松手&lt;/strong&gt; 将双目 3D 红外热成像、高分辨仿生视触觉传感与六轴柔顺力控机械臂融为一体。搭载八大秒级快换物理能量探头，以始终如一的温润力道，重塑深层肌筋膜松解与身心康复体验。"><strong class="text-[#201814] font-medium">MasAI Robotics</strong> unites binocular 3D infrared thermography, high-resolution bionic visuotactile sensing, and a 6-axis compliant force-controlled arm. Paired with eight quick-swap physical energy effectors, it delivers consistent deep-tissue recovery.</p>
+
+            <div class="hero-reveal-item flex flex-wrap items-center gap-3.5 mb-8">
+              <a href="#outcomes" class="btn-primary magnetic-btn">
+                <span data-zh="查看康复与体态实证">View Rehabilitation Outcomes</span>
+                <span aria-hidden="true">↓</span>
+              </a>
+              <button type="button" data-open-video class="btn-secondary magnetic-btn">
+                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[#b5422c] text-white text-[10px]">▶</span>
+                <span data-zh="观看真机理疗实拍 (00:20)">Watch Robot in Action (00:20)</span>
+              </button>
+            </div>
+
+            <!-- Pure Hardware & Functional Performance Metrics -->
+            <div class="hero-reveal-item grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-[#201814]/12">
+              <div>
+                <div class="serif-display text-2xl sm:text-3xl text-[#201814] tabular" data-zh-html="6&lt;span class=&quot;text-[#b5422c] text-base ml-0.5&quot;&gt;轴&lt;/span&gt;">6<span class="text-[#b5422c] text-sm ml-1 font-mono">DOF</span></div>
+                <div class="text-xs text-[#6e5f55] mt-0.5" data-zh="仿生柔顺恒力机械臂">Compliant Force Arm</div>
+              </div>
+              <div>
+                <div class="serif-display text-2xl sm:text-3xl text-[#201814] tabular" data-zh-html="8&lt;span class=&quot;text-[#b5422c] text-base ml-0.5&quot;&gt;维&lt;/span&gt;">8<span class="text-[#b5422c] text-sm ml-1 font-mono">MOD</span></div>
+                <div class="text-xs text-[#6e5f55] mt-0.5" data-zh="快换多模物理探头">Quick-Swap Effectors</div>
+              </div>
+              <div>
+                <div class="serif-display text-2xl sm:text-3xl text-[#201814] tabular">45<span class="text-[#b5422c] text-lg">°C+</span></div>
+                <div class="text-xs text-[#6e5f55] mt-0.5" data-zh="真皮深层内源热激活">Deep Dermal RF Heat</div>
+              </div>
+              <div>
+                <div class="serif-display text-2xl sm:text-3xl text-[#201814] tabular">≤42<span class="text-[#b5422c] text-lg">°C</span></div>
+                <div class="text-xs text-[#6e5f55] mt-0.5" data-zh="表皮智能恒温安全守护">Dual Skin Thermal Guard</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: 360° Axis-Calibrated Interactive Turntable Stage -->
+          <div class="turntable-wrapper">
+            <div id="turntable-stage" class="turntable-stage" aria-label="Drag horizontally to rotate the MasAI robot 360 degrees" data-zh-aria="左右拖拽可 360 度旋转查看 MasAI 轻松手机器人">
+              <canvas id="bionic-aura-canvas" aria-hidden="true"></canvas>
+              <div class="turntable-orbit-ring" aria-hidden="true"></div>
+
+              <div class="drag-hint-badge">
+                <span data-zh="⇄ 左右拖拽机身 360° 自由检视">⇄ DRAG ROBOT 360° TO INSPECT</span>
+                <strong id="tt-deg-readout" class="text-[#b5422c] tabular">000°</strong>
+              </div>
+
+              <!-- Dual-Frame Seamless Optical Interpolation Viewport -->
+              <div class="turntable-viewport">
+                <img
+                  id="tt-frame-a"
+                  src="./public/assets/turntable/robot-000.png"
+                  data-src="./public/assets/turntable/robot-000.png"
+                  alt="MasAI Robotics embodied AI physiotherapy robot 360-degree interactive front view" data-zh-alt="MasAI 轻松手具身智能理疗机器人 360 度正视交互图"
+                  width="896"
+                  height="1200"
+                  fetchpriority="high"
+                  decoding="async"
+                  class="turntable-frame"
+                />
+                <img
+                  id="tt-frame-b"
+                  src="./public/assets/turntable/robot-045.png"
+                  data-src="./public/assets/turntable/robot-045.png"
+                  alt="MasAI Robotics embodied AI physiotherapy robot multi-angle view" data-zh-alt="MasAI 轻松手具身智能理疗机器人多角度过渡视图"
+                  width="896"
+                  height="1200"
+                  decoding="async"
+                  class="turntable-frame"
+                  style="opacity: 0;"
+                />
+              </div>
+
+              <!-- 4 Orbiting 3D-Projected Hardware Anatomy Pins -->
+              <button type="button" class="anatomy-pin active" aria-label="01 Binocular 3D Depth Vision and Infrared Thermography" data-zh-aria="01 双目 3D 深度视觉与红外热成像">01</button>
+              <button type="button" class="anatomy-pin" aria-label="02 High-Resolution Bionic Visuotactile Head" data-zh-aria="02 高分辨仿生视触觉灵巧端">02</button>
+              <button type="button" class="anatomy-pin" aria-label="03 6-Axis Bionic Compliant Robotic Arm" data-zh-aria="03 六轴仿生柔顺力控机械臂">03</button>
+              <button type="button" class="anatomy-pin" aria-label="04 Rear 13.3-inch Meridian Digital-Twin Console" data-zh-aria="04 背部 13.3 英寸经络触控屏">04</button>
+            </div>
+
+            <!-- Precision 360° Scrubber & Single-Row Angle Presets Dock -->
+            <div class="turntable-controls">
+              <div class="flex items-center gap-3">
+                <span class="mono-tag text-[10px] text-[#8a7a6f] shrink-0">0°</span>
+                <input id="tt-scrubber" type="range" min="0" max="359" value="0" aria-label="360-degree rotation angle slider" data-zh-aria="360度旋转角度滑块" class="turntable-scrubber" />
+                <span class="mono-tag text-[10px] text-[#8a7a6f] shrink-0">360°</span>
+              </div>
+              <div class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-1">
+                <div class="flex flex-wrap sm:flex-nowrap items-center gap-0.5">
+                  <button type="button" class="angle-pill active" data-angle="0" data-zh="0° 正视">0° Front</button>
+                  <button type="button" class="angle-pill" data-angle="45" data-zh="45° 右前">45° R</button>
+                  <button type="button" class="angle-pill" data-angle="90" data-zh="90° 侧臂">90° Side</button>
+                  <button type="button" class="angle-pill" data-angle="180" data-zh="180° 背部触控屏">180° Rear</button>
+                  <button type="button" class="angle-pill" data-angle="270" data-zh="270° 左侧">270° L</button>
+                </div>
+                <button type="button" id="tt-auto-btn" class="angle-pill shrink-0 !border-[#201814]/15">↻ Orbit</button>
+              </div>
+            </div>
+
+            <!-- Live Hardware Telemetry HUD Docked Cleanly Beneath Controls -->
+            <div class="telemetry-hud" role="region" aria-live="polite">
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span id="hud-code" class="mono-tag text-[#b5422c] font-semibold text-[11px]">NODE 01 · 3D VISION & IR</span>
+                <span class="mono-tag text-[10px] text-[#8a7a6f]" data-zh="点击机身圆标自动转向">CLICK PINS TO ROTATE</span>
+              </div>
+              <h2 id="hud-title" class="text-xs sm:text-sm font-semibold text-[#201814] m-0">Binocular 3D Depth Vision + Infrared Thermography</h2>
+              <div id="hud-spec" class="text-[11px] font-medium text-[#8c583a] mt-0.5">Millimeter-Grade 3D Anatomy Reconstruction · Thermal Anomaly Mapping</div>
+              <p id="hud-desc" class="text-[11px] text-[#5c4e45] mt-1 mb-0 leading-relaxed">
+                Scans spinal and limb curvature in real time to build a 3D body digital twin, pinpointing acupoints and deep myofascial knots.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pure Functional Architecture Marquee Strip (Zero External Co-Branding) -->
+      <div class="relative z-10 border-t border-[#201814]/10 pt-4 mt-5 overflow-hidden">
+        <div class="marquee-track mono-tag text-[#6e5f55]">
+          <span data-zh="✦ MAS 超级健康智能体闭环：三维感知 — 智能辨证 — 路径规划 — 恒力执行 — 档案进化">✦ MAS EMBODIED AGENT LOOP: 3D SENSE — AIGA ANALYZE — PATH PLAN — COMPLIANT ACT — ARCHIVE EVOLVE</span>
+          <span data-zh="✦ 双效能量协同：聚焦磁震波深筋膜解结 × 45°C 超玛吉多极射频内源温通">✦ DUAL-ENERGY SYNERGY: FOCUSED ACOUSTIC SHOCKWAVE × 45°C DEEP DERMAL MULTIPOLAR RF</span>
+          <span data-zh="✦ 八维秒级快换探头：超玛吉射频 · 聚焦磁震波 · 动态负压 · 仿生智慧指 · 超声波 · 恒力筋膜 · 原木艾灸 · 脊柱双叉">✦ EIGHT QUICK-SWAP EFFECTORS: RF · SHOCKWAVE · VACUUM · BIONIC FINGER · ULTRASOUND · PERCUSSION · MOXA · DUAL-SPINE</span>
+          <span data-zh="✦ 三重硬件级安全守护：毫秒级力矩退让瞬停 · ≤42°C 表皮双路恒温控制 · 独立物理红宝石急停">✦ TRIPLE HARDWARE SAFETY: MILLISECOND TORQUE RETREAT · ≤42°C SKIN THERMAL GUARD · PHYSICAL RUBY E-STOP</span>
+          <span data-zh="✦ MAS 超级健康智能体闭环：三维感知 — 智能辨证 — 路径规划 — 恒力执行 — 档案进化">✦ MAS EMBODIED AGENT LOOP: 3D SENSE — AIGA ANALYZE — PATH PLAN — COMPLIANT ACT — ARCHIVE EVOLVE</span>
+          <span data-zh="✦ 双效能量协同：聚焦磁震波深筋膜解结 × 45°C 超玛吉多极射频内源温通">✦ DUAL-ENERGY SYNERGY: FOCUSED ACOUSTIC SHOCKWAVE × 45°C DEEP DERMAL MULTIPOLAR RF</span>
+          <span data-zh="✦ 八维秒级快换探头：超玛吉射频 · 聚焦磁震波 · 动态负压 · 仿生智慧指 · 超声波 · 恒力筋膜 · 原木艾灸 · 脊柱双叉">✦ EIGHT QUICK-SWAP EFFECTORS: RF · SHOCKWAVE · VACUUM · BIONIC FINGER · ULTRASOUND · PERCUSSION · MOXA · DUAL-SPINE</span>
+          <span data-zh="✦ 三重硬件级安全守护：毫秒级力矩退让瞬停 · ≤42°C 表皮双路恒温控制 · 独立物理红宝石急停">✦ TRIPLE HARDWARE SAFETY: MILLISECOND TORQUE RETREAT · ≤42°C SKIN THERMAL GUARD · PHYSICAL RUBY E-STOP</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 01 (DARK CINEMA): Embodied Perception & Tissue Physics Simulator
+         ===================================================================== -->
+    <section id="perception" class="section-obsidian">
+      <div class="container-arch">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-14 reveal-up">
+          <div class="lg:col-span-7">
+            <span class="mono-tag text-[#d6b289]">01 / EMBODIED PERCEPTION & TISSUE PHYSICS</span>
+            <h2 class="serif-display section-h2 mt-3 text-[#f5efe7]" data-zh-html="同一人体组织剖面，&lt;br /&gt;看清&lt;span class=&quot;serif-en text-[#d6b289]&quot;&gt; Algorithm &lt;/span&gt;穿透深筋膜的本质差异。">Inside One Tissue Cross-Section:<br />Why <span class="serif-en text-[#d6b289]">Focused Energy</span> Goes Deeper.</h2>
+          </div>
+          <p class="lg:col-span-5 text-sm sm:text-base text-[#a79a8e] leading-relaxed m-0" data-zh-html="传统人工推拿易随体能衰减，普通筋膜枪止步于浅层机械回弹。MasAI 轻松手通过&lt;strong&gt;“感知—思考—规划—执行—进化”&lt;/strong&gt;全栈闭环，驱动聚焦声学脉冲与多极射频精准直达深筋膜靶点。">Manual massage fatigues over time, while percussive guns rebound at shallow layers. MasAI closes a full <strong>Sense — Think — Plan — Act — Evolve</strong> loop, converging focused acoustic waves and multipolar RF directly onto deep myofascial knots.</p>
+        </div>
+
+        <div class="obsidian-card p-6 sm:p-10 mb-10 reveal-up">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-5 space-y-3">
+              <div class="mono-tag text-xs text-[#a79a8e] mb-2" data-zh="切换作用机制实时观察组织能量场 ↓">SWITCH MODALITY TO OBSERVE TISSUE ENERGY FIELD ↓</div>
+
+              <button type="button" class="mode-tab" data-mode="manual">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-semibold text-sm" data-zh="01 · 传统人工手法推拿">01 · Manual Hand Massage</span>
+                  <span class="mono-tag text-[10.5px] opacity-70 shrink-0" data-zh="浅表形变">SHALLOW SHEAR</span>
+                </div>
+                <p class="text-xs opacity-75 mt-1 mb-0" data-zh="慢压与横向推移，能量在皮下浅表衰减，难以持续穿透深筋膜。">Slow surface compression dissipates rapidly in subcutaneous fat, struggling to penetrate thick deep fascia.</p>
+              </button>
+
+              <button type="button" class="mode-tab" data-mode="gun">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-semibold text-sm" data-zh="02 · 普通高频筋膜枪">02 · Percussive Fascia Gun</span>
+                  <span class="mono-tag text-[10.5px] opacity-70 shrink-0" data-zh="往复回弹">SURFACE REBOUND</span>
+                </div>
+                <p class="text-xs opacity-75 mt-1 mb-0" data-zh="单一垂直机械叩击，浅表震颤明显，遇脊柱骨突易产生痛感。">Raw vertical impact causes shallow vibration and sharp discomfort near bony spinous processes.</p>
+              </button>
+
+              <button type="button" class="mode-tab active" data-mode="masai">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="font-semibold text-sm text-[#f5efe7]" data-zh="03 · MasAI 聚焦磁震波 × 超玛吉 RF">03 · MasAI Wave × Thermal RF</span>
+                  <span class="mono-tag text-[10.5px] px-2 py-0.5 rounded bg-[#b5422c] text-white shrink-0" data-zh="波前收敛">FOCAL CONVERGE</span>
+                </div>
+                <p class="text-xs opacity-85 mt-1 mb-0" data-zh="声学脉冲无损穿过表皮向深筋膜“固定焦区”收敛，协同 45°C 真皮射频热场。">Acoustic pulses pass gently through skin to converge on deep fascia adhesions alongside a 45°C dermal RF field.</p>
+              </button>
+
+              <div class="pt-4 mt-4 border-t border-white/10 space-y-2 text-xs">
+                <div id="sim-badge" class="mono-tag text-[#d6b289]">MODE 03 · MASAI FOCUSED WAVE × THERMAL RF</div>
+                <div class="flex items-baseline justify-between gap-3">
+                  <span class="text-[#a79a8e] shrink-0 whitespace-nowrap" data-zh="有效作用深度：">Effective Depth:</span>
+                  <span id="sim-depth" class="text-[#f5efe7] font-medium text-right">35–50 mm deep-fascia focal zone + 45°C RF</span>
+                </div>
+                <div class="flex items-baseline justify-between gap-3">
+                  <span class="text-[#a79a8e] shrink-0 whitespace-nowrap" data-zh="输出一致性：">Consistency:</span>
+                  <span id="sim-consistency" class="text-[#f5efe7] font-medium text-right">AI constant-force · 100% repeatable</span>
+                </div>
+                <p id="sim-mechanism" class="text-[#a79a8e] leading-relaxed pt-1 m-0">
+                  Acoustic pulses pass gently through epidermis to converge on deep fascia knots, while multipolar RF warms dermis to 45°C+ (skin guarded ≤42°C) for 2–3h lasting warmth.
+                </p>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7">
+              <div class="rounded-2xl border border-white/10 bg-[#0d0b0a] p-3 sm:p-4">
+                <div class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 text-[10.5px] mono-tag text-[#a79a8e] px-2 pb-2 whitespace-nowrap">
+                  <span data-zh="REAL-TIME TISSUE CROSS-SECTION">LIVE TISSUE CROSS-SECTION SIMULATION</span>
+                  <span data-zh="生物物理作用示意 · 非医疗诊断替代">BIOPHYSICAL ILLUSTRATION · NON-MEDICAL</span>
+                </div>
+                <canvas id="tissue-sim-canvas" class="w-full h-[330px] block rounded-xl"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5-Step Agent Loop Cards with Uniform Single-Line Titles -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 reveal-up">
+          <div class="obsidian-card p-5">
+            <div class="mono-tag text-[#d6b289] mb-2">STEP 01 · SENSE</div>
+            <h3 class="text-[15px] font-semibold m-0 whitespace-nowrap" data-zh="三维体态与热感采集">3D Thermal Scan</h3>
+            <p class="text-xs text-[#a79a8e] mt-2 mb-0" data-zh="双目深度相机与红外热成像秒级扫描，捕捉肌群张力与热分布。">Binocular depth vision and infrared thermography map muscle tension and thermal anomalies in seconds.</p>
+          </div>
+          <div class="obsidian-card p-5">
+            <div class="mono-tag text-[#d6b289] mb-2">STEP 02 · THINK</div>
+            <h3 class="text-[15px] font-semibold m-0 whitespace-nowrap" data-zh="AIGA 大模型辨证分析">AIGA Assessment</h3>
+            <p class="text-xs text-[#a79a8e] mt-2 mb-0" data-zh="融合深层康养工艺模型与个体体征数据，精准定位劳损结节。">Synthesizes meridian kinematics with real-time biometric signals to pinpoint deep myofascial trigger points.</p>
+          </div>
+          <div class="obsidian-card p-5">
+            <div class="mono-tag text-[#d6b289] mb-2">STEP 03 · PLAN</div>
+            <h3 class="text-[15px] font-semibold m-0 whitespace-nowrap" data-zh="生成千人千面路径">Path Planning</h3>
+            <p class="text-xs text-[#a79a8e] mt-2 mb-0" data-zh="智能规划探头组合、接触压力曲线、热能档位与经络行进轨迹。">Dynamically orchestrates effector combinations, force envelopes, thermal levels, and meridian vectors.</p>
+          </div>
+          <div class="obsidian-card p-5">
+            <div class="mono-tag text-[#d6b289] mb-2">STEP 04 · ACT</div>
+            <h3 class="text-[15px] font-semibold m-0 whitespace-nowrap" data-zh="微米级柔顺力控执行">Compliant Force</h3>
+            <p class="text-xs text-[#a79a8e] mt-2 mb-0" data-zh="六轴机械臂实时呼吸跟随，毫秒级触觉反馈确保安全温润。">6-DOF arm tracks natural breathing motion in real time with millisecond visuotactile force feedback.</p>
+          </div>
+          <div class="obsidian-card p-5">
+            <div class="mono-tag text-[#d6b289] mb-2">STEP 05 · EVOLVE</div>
+            <h3 class="text-[15px] font-semibold m-0 whitespace-nowrap" data-zh="数字健康档案自进化">Health Twin Archive</h3>
+            <p class="text-xs text-[#a79a8e] mt-2 mb-0" data-zh="自动沉淀多轮体征评分对比，每一次调理都更懂你的身体。">Tracks multi-session posture and tension scores automatically so every session adapts closer to your body.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 02: Asymmetric Dual-Energy Synergy & Four Core Scenarios
+         ===================================================================== -->
+    <section id="dual-energy" class="py-20 sm:py-28 border-b border-[#201814]/10">
+      <div class="container-arch">
+        <div class="max-w-3xl mb-14 reveal-up">
+          <span class="mono-tag text-[#b5422c]">02 / DUAL-MODALITY SYNERGY</span>
+          <h2 class="serif-display section-h2 mt-3" data-zh-html="超玛吉温热塑形 × 磁震波深层松解，&lt;br /&gt;双效协同，唤醒身体自愈节律。">Thermal RF × Focused Shockwave,<br />Dual Synergy for Deep Recovery.</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-12 reveal-up">
+          <article class="spotlight-card lg:col-span-7 p-7 sm:p-10 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <span class="mono-tag px-3 py-1 rounded-full bg-[#b5422c]/10 text-[#b5422c] font-semibold" data-zh="THERMAL RF · 超玛吉多极射频">THERMAL RF · MULTIPOLAR RADIOFREQUENCY</span>
+                <span class="mono-tag text-[#8a7a6f]">30 MIN STANDARD PROTOCOL</span>
+              </div>
+              <h3 class="serif-display text-2xl sm:text-3xl mb-3" data-zh="45°C 真皮深层内源生热，2–3 小时持续暖通代谢">45°C Deep Dermal Endogenous Heat with 2–3h Lasting Warmth</h3>
+              <p class="text-sm text-[#5c4e45] leading-relaxed max-w-2xl" data-zh-html="采用 RF 多极射频能量直达真皮深层（升温至 45°C 以上），同时表皮恒定控制在舒适的 42°C 以内。30 分钟标准疗程可带动人体基础体温温和回升 1–2°C，诱导胶原新生重塑，深入适配&lt;strong&gt;腰腹紧致塑形、畏寒排湿与腹部循环调理&lt;/strong&gt;。">Multipolar RF energy heats the deep dermis above 45°C while keeping the epidermis comfortably below 42°C. A 30-minute session gently elevates core warmth by 1–2°C, stimulating collagen remodeling for <strong>waistline sculpting, cold-dampness relief, and abdominal circulation</strong>.</p>
+            </div>
+            <div class="grid grid-cols-3 gap-4 pt-6 mt-6 border-t border-[#201814]/10">
+              <div>
+                <div class="serif-display text-2xl sm:text-3xl text-[#b5422c] tabular">45°C+</div>
+                <div class="text-xs text-[#6e5f55]" data-zh="真皮靶区激活温度">Dermal Activation</div>
+              </div>
+              <div>
+                <div class="serif-display text-2xl sm:text-3xl text-[#201814] tabular">+1~2°C</div>
+                <div class="text-xs text-[#6e5f55]" data-zh="基础体温温和提升">Core Thermal Lift</div>
+              </div>
+              <div>
+                <div class="serif-display text-2xl sm:text-3xl text-[#201814] tabular">2–3h</div>
+                <div class="text-xs text-[#6e5f55]" data-zh="疗后持续温热余韵">Lasting Warmth</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="spotlight-card lg:col-span-5 p-7 sm:p-10 flex flex-col justify-between bg-[#efe8dc]/80">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="mono-tag px-3 py-1 rounded-full bg-[#201814]/10 text-[#201814] font-semibold" data-zh="ACOUSTIC WAVE · 聚焦磁震波">ACOUSTIC WAVE · FOCUSED SHOCKWAVE</span>
+                <span class="mono-tag text-[#8a7a6f]">FASCIA RELEASE</span>
+              </div>
+              <h3 class="serif-display text-2xl sm:text-3xl mb-3" data-zh="声波穿透筋膜粘连，精准瓦解深层酸痛结节">Focused Acoustic Pulses Dissolve Deep Myofascial Knots</h3>
+              <p class="text-sm text-[#5c4e45] leading-relaxed" data-zh="基于现代肌筋膜链原理，将聚焦声波能量精准传导至传统手指难以触及的深层痛点，改善局部微循环、松解长期伏案形成的肩颈僵硬、富贵包与腰背慢性劳损。">Guided by myofascial meridian chains, focused acoustic energy reaches deep trigger points beyond manual finger pressure—relieving cervical stiffness, C7 neck humps, frozen shoulders, and chronic lumbar strain.</p>
+            </div>
+            <div class="mt-6 rounded-2xl overflow-hidden border border-[#201814]/10 bg-white/80 p-4 flex items-center gap-4">
+              <img src="./public/assets/probe-02-shockwave.jpg" alt="MasAI focused shockwave effector studio macro view" data-zh-alt="MasAI 轻松手聚焦磁震波理疗头工业设计微距图" width="1024" height="1024" loading="lazy" class="w-20 h-20 rounded-xl object-cover shrink-0" />
+              <div class="text-xs text-[#5c4e45]">
+                <div class="font-semibold text-[#201814] mb-1" data-zh="先松解 · 再温通 · 双效黄金序贯">Release First · Warm Second · Golden Sequence</div>
+                <span data-zh="先以磁震波打开深层筋膜通道，再以超玛吉射频温热加速代谢循环，构建层次分明的复合理疗体感。">Focused shockwaves unlock deep fascia channels first, followed by multipolar RF warmth to accelerate metabolic recovery.</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 4 Real Robot Treatment Application Strips -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal-up">
+          <div class="spotlight-card overflow-hidden">
+            <img src="./public/assets/scene-01-neck.jpg" alt="MasAI robot performing neck and trapezius release" data-zh-alt="肩颈斜方肌靶向松解理疗场景" width="324" height="208" loading="lazy" class="w-full aspect-[16/10] object-cover" />
+            <div class="p-4">
+              <div class="mono-tag text-[10px] text-[#b5422c]">ZONE 01 · CERVICAL & TRAPEZIUS</div>
+              <h4 class="text-sm font-semibold mt-1 mb-1" data-zh="肩颈斜方肌靶向松解">Neck &amp; Shoulder Deep Release</h4>
+              <p class="text-xs text-[#5c4e45] m-0" data-zh="针对长期伏案导致的转头受限、肩颈僵硬与富贵包淤堵。">Targets forward-head stiffness and C7 tension knots.</p>
+            </div>
+          </div>
+          <div class="spotlight-card overflow-hidden">
+            <img src="./public/assets/scene-02-back.jpg" alt="MasAI robot gliding symmetrically along paraspinal muscles" data-zh-alt="全背竖脊肌与膀胱经疏通场景" width="324" height="208" loading="lazy" class="w-full aspect-[16/10] object-cover" />
+            <div class="p-4">
+              <div class="mono-tag text-[10px] text-[#b5422c]">ZONE 02 · PARASPINAL MERIDIAN</div>
+              <h4 class="text-sm font-semibold mt-1 mb-1" data-zh="全背竖脊肌对称疏通">Full-Back Meridian Gliding</h4>
+              <p class="text-xs text-[#5c4e45] m-0" data-zh="呼吸跟随贴合背部曲率，避开棘突深压两侧酸胀劳损带。">Follows spinal curvature while avoiding spinous bones.</p>
+            </div>
+          </div>
+          <div class="spotlight-card overflow-hidden">
+            <img src="./public/assets/scene-03-waist.jpg" alt="MasAI robot applying 45°C multipolar RF sculpting to waistline" data-zh-alt="腰腹超玛吉射频温热塑形场景" width="324" height="208" loading="lazy" class="w-full aspect-[16/10] object-cover" />
+            <div class="p-4">
+              <div class="mono-tag text-[10px] text-[#b5422c]">ZONE 03 · CORE & WAISTLINE</div>
+              <h4 class="text-sm font-semibold mt-1 mb-1" data-zh="腰腹深层温热紧致护理">Core Thermal RF Sculpting</h4>
+              <p class="text-xs text-[#5c4e45] m-0" data-zh="45°C 内源射频协同温灸，收紧腰腹松弛线条、温通寒湿。">45°C multipolar RF firms contours and warms the core.</p>
+            </div>
+          </div>
+          <div class="spotlight-card overflow-hidden">
+            <img src="./public/assets/scene-04-track.jpg" alt="Longitudinal digital health twin tracking thermal and tension scores" data-zh-alt="多轮体态与肌张力数字档案追踪" width="324" height="208" loading="lazy" class="w-full aspect-[16/10] object-cover" />
+            <div class="p-4">
+              <div class="mono-tag text-[10px] text-[#b5422c]">ZONE 04 · DIGITAL HEALTH TWIN</div>
+              <h4 class="text-sm font-semibold mt-1 mb-1" data-zh="全周期数字档案追踪">Longitudinal Biometric Archive</h4>
+              <p class="text-xs text-[#5c4e45] m-0" data-zh="自动记录每次热成像与肌张力变化，动态调优后续方案。">Logs thermal maps and recovery scores after every session.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 03: Unified High-Definition 8-in-1 Modular Probe Matrix
+         ===================================================================== -->
+    <section id="modules" class="py-20 sm:py-28 bg-[#efe8dc]/55 border-b border-[#201814]/10">
+      <div class="container-arch">
+        <div class="flex flex-col xl:flex-row xl:items-end justify-between gap-6 mb-12 reveal-up">
+          <div>
+            <span class="mono-tag text-[#b5422c]">03 / EIGHT PRECISION MODULAR EFFECTORS</span>
+            <h2 class="serif-display section-h2 mt-3 m-0" data-zh-html="八大模块化物理能量探头，&lt;br /&gt;秒级快换，全维覆盖肩、背、腰、腹、腿。">Eight Quick-Swap Energy Effectors,<br />Full-Body Coverage in Seconds.</h2>
+          </div>
+          <div class="flex flex-wrap sm:flex-nowrap gap-2 shrink-0" role="tablist" aria-label="Filter effectors by function" data-zh-aria="按功效筛选探头">
+            <button type="button" class="filter-pill active" data-filter="all" data-zh="全部 8 大模块">All 8</button>
+            <button type="button" class="filter-pill" data-filter="pain" data-zh="肩颈脊柱松解">Neck &amp; Spine</button>
+            <button type="button" class="filter-pill" data-filter="shape" data-zh="温热排湿塑形">Thermal Sculpt</button>
+            <button type="button" class="filter-pill" data-filter="sport" data-zh="运动筋膜修复">Sport Recovery</button>
+          </div>
+        </div>
+
+        <div class="probe-grid reveal-up">
+          <article class="probe-card" data-tags="shape">
+            <div class="probe-img-wrap">
+              <img src="./public/assets/probe-01-rf.jpg" alt="01 Multipolar Thermal RF Effector studio macro" data-zh-alt="01 超玛吉多极射频温热探头高清微距图" width="1024" height="1024" loading="lazy" />
+              <span class="absolute top-3 left-3 mono-tag px-2.5 py-1 rounded-full bg-[#201814]/80 text-white text-[11px] backdrop-blur-sm">01 · RF THERMAL</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-semibold m-0" data-zh="超玛吉温热头">Multipolar Thermal RF Head</h3>
+                <p class="text-xs text-[#5c4e45] mt-2 leading-relaxed" data-zh="CNC 钛银锁环配多极射频球阵，真皮深层升温至 45°C+，紧致腰腹线条、改善畏寒与代谢循环。">CNC titanium collar with multipolar RF electrodes heats the deep dermis to 45°C+, firming waist contours and boosting circulation.</p>
+              </div>
+              <div class="probe-foot-tag text-[#b5422c] pt-3 mt-3 border-t border-[#201814]/8" data-zh="腰腹紧致 · 射频内源热">CORE SCULPT · ENDOGENOUS RF</div>
+            </div>
+          </article>
+
+          <article class="probe-card" data-tags="pain sport">
+            <div class="probe-img-wrap">
+              <img src="./public/assets/probe-02-shockwave.jpg" alt="02 Focused Shockwave Effector studio macro" data-zh-alt="02 聚焦磁震波深层松解探头高清微距图" width="1024" height="1024" loading="lazy" />
+              <span class="absolute top-3 left-3 mono-tag px-2.5 py-1 rounded-full bg-[#201814]/80 text-white text-[11px] backdrop-blur-sm">02 · SHOCKWAVE</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-semibold m-0" data-zh="聚焦磁震波头">Focused Shockwave Head</h3>
+                <p class="text-xs text-[#5c4e45] mt-2 leading-relaxed" data-zh="深蓝声学聚焦硅胶头，声波脉冲无损穿透浅表直达深筋膜粘连焦区，靶向瓦解富贵包与肩背劳损。">Acoustic focusing dome converges energy directly onto deep fascia adhesions to relieve neck humps, frozen shoulders, and back strain.</p>
+              </div>
+              <div class="probe-foot-tag text-[#b5422c] pt-3 mt-3 border-t border-[#201814]/8" data-zh="富贵包 · 深筋膜解结">NECK HUMP · FASCIA RELEASE</div>
+            </div>
+          </article>
+
+          <article class="probe-card" data-tags="shape pain">
+            <div class="probe-img-wrap">
+              <img src="./public/assets/probe-03-vacuum.jpg" alt="03 Dynamic Vacuum Cupping Effector studio macro" data-zh-alt="03 动态负压走罐吸附探头高清微距图" width="1024" height="1024" loading="lazy" />
+              <span class="absolute top-3 left-3 mono-tag px-2.5 py-1 rounded-full bg-[#201814]/80 text-white text-[11px] backdrop-blur-sm">03 · VACUUM</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-semibold m-0" data-zh="动态负压吸附头">Dynamic Vacuum Head</h3>
+                <p class="text-xs text-[#5c4e45] mt-2 leading-relaxed" data-zh="亲肤软硅胶气密吸口结合智能变频负压，温和提拉浅深筋膜间隙，实现无痛走罐与气血疏通。">Skin-friendly silicone seal with adaptive negative-pressure modulation gently lifts fascial planes for painless gliding decompression.</p>
+              </div>
+              <div class="probe-foot-tag text-[#b5422c] pt-3 mt-3 border-t border-[#201814]/8" data-zh="经络走罐 · 祛湿微循环">VACUUM GLIDE · CIRCULATION</div>
+            </div>
+          </article>
+
+          <article class="probe-card" data-tags="pain">
+            <div class="probe-img-wrap">
+              <img src="./public/assets/probe-04-finger.jpg" alt="04 Bionic Visuotactile Finger Effector studio macro" data-zh-alt="04 仿生视触觉灵巧指探头高清微距图" width="1024" height="1024" loading="lazy" />
+              <span class="absolute top-3 left-3 mono-tag px-2.5 py-1 rounded-full bg-[#b5422c] text-white text-[11px] backdrop-blur-sm">04 · BIONIC TACTILE</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-semibold m-0" data-zh="仿生智慧指（灵巧指）">Bionic Tactile Finger</h3>
+                <p class="text-xs text-[#5c4e45] mt-2 leading-relaxed" data-zh="仿生拇指倾角配高灵敏视触觉弹性体，精准寻穴点按、拨筋揉压，毫米级复现大师指腹渗透劲道。">Biomimetic thumb angle paired with high-sensitivity tactile elastomer replicates master acupressure and deep tendon kneading.</p>
+              </div>
+              <div class="probe-foot-tag text-[#b5422c] pt-3 mt-3 border-t border-[#201814]/8" data-zh="精准点穴 · 舒压助眠">ACUPRESSURE · SLEEP RELIEF</div>
+            </div>
+          </article>
+
+          <article class="probe-card" data-tags="sport pain">
+            <div class="probe-img-wrap">
+              <img src="./public/assets/probe-05-ultrasound.jpg" alt="05 Ultrasonic Permeation Effector studio macro" data-zh-alt="05 高频超声波深层渗透探头高清微距图" width="1024" height="1024" loading="lazy" />
+              <span class="absolute top-3 left-3 mono-tag px-2.5 py-1 rounded-full bg-[#201814]/80 text-white text-[11px] backdrop-blur-sm">05 · ULTRASOUND</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-semibold m-0" data-zh="超声波渗透头">Ultrasonic Permeation Head</h3>
+                <p class="text-xs text-[#5c4e45] mt-2 leading-relaxed" data-zh="精密缎面金属声学耦合盘，高频微幅超声波深层渗透关节与肌腱周围软组织，温和加速机能恢复。">Satin metallic acoustic coupling disc delivers micro-amplitude high-frequency ultrasound to soothe peri-articular soft tissues.</p>
+              </div>
+              <div class="probe-foot-tag text-[#b5422c] pt-3 mt-3 border-t border-[#201814]/8" data-zh="高频导入 · 软组织养护">ULTRASOUND · JOINT RECOVERY</div>
+            </div>
+          </article>
+
+          <article class="probe-card" data-tags="sport">
+            <div class="probe-img-wrap">
+              <img src="./public/assets/probe-06-fascia.jpg" alt="06 Force-Guided Fascia Percussion Effector studio macro" data-zh-alt="06 恒力高频筋膜叩击探头高清微距图" width="1024" height="1024" loading="lazy" />
+              <span class="absolute top-3 left-3 mono-tag px-2.5 py-1 rounded-full bg-[#201814]/80 text-white text-[11px] backdrop-blur-sm">06 · PERCUSSION</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-semibold m-0" data-zh="恒力高频筋膜头">Force-Guided Fascia Head</h3>
+                <p class="text-xs text-[#5c4e45] mt-2 leading-relaxed" data-zh="在六轴力控护航下自动避让骨骼突起，对臀腿与背部大肌群进行均匀垂直叩击，快速释放运动疲劳。">Guided by 6-DOF force control to automatically bypass bony landmarks while releasing post-workout fatigue in large muscle groups.</p>
+              </div>
+              <div class="probe-foot-tag text-[#b5422c] pt-3 mt-3 border-t border-[#201814]/8" data-zh="大肌群唤醒 · 运动恢复">PERCUSSION · MUSCLE WAKE</div>
+            </div>
+          </article>
+
+          <article class="probe-card" data-tags="shape pain">
+            <div class="probe-img-wrap">
+              <img src="./public/assets/probe-07-moxa.jpg" alt="07 Walnut Thermal Moxibustion Effector studio macro" data-zh-alt="07 胡桃原木温控艾灸理疗头高清微距图" width="1024" height="1024" loading="lazy" />
+              <span class="absolute top-3 left-3 mono-tag px-2.5 py-1 rounded-full bg-[#201814]/80 text-white text-[11px] backdrop-blur-sm">07 · MOXIBUSTION</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-semibold m-0" data-zh="原木温控艾灸头">Walnut Thermal Moxa Head</h3>
+                <p class="text-xs text-[#5c4e45] mt-2 leading-relaxed" data-zh="天然胡桃木透气聚热腔配碳化导热环，将东方悬灸雀啄灸手法数字化，净烟恒温、温通散寒。">Natural walnut heat-retaining chamber digitizes traditional suspended moxibustion—smokeless, constant-temperature meridian warming.</p>
+              </div>
+              <div class="probe-foot-tag text-[#b5422c] pt-3 mt-3 border-t border-[#201814]/8" data-zh="数字悬灸 · 扶阳固本">WALNUT MOXA · WARM VITALITY</div>
+            </div>
+          </article>
+
+          <article class="probe-card" data-tags="pain sport">
+            <div class="probe-img-wrap">
+              <img src="./public/assets/probe-08-fork.jpg" alt="08 Dual-Spine Paraspinal Fork Effector studio macro" data-zh-alt="08 脊柱夹脊贴合双叉探头高清微距图" width="1024" height="1024" loading="lazy" />
+              <span class="absolute top-3 left-3 mono-tag px-2.5 py-1 rounded-full bg-[#201814]/80 text-white text-[11px] backdrop-blur-sm">08 · DUAL-SPINE</span>
+            </div>
+            <div class="p-5 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="text-lg font-semibold m-0" data-zh="脊柱贴合双叉头">Dual-Spine Paraspinal Fork</h3>
+                <p class="text-xs text-[#5c4e45] mt-2 leading-relaxed" data-zh="人体工学 U 型双点柔弹分叉结构，精准跨过脊椎棘突，沿脊柱两侧夹脊穴与竖脊肌同步对称疏通。">Ergonomic U-shaped dual-prong geometry straddles spinous processes to release bilateral erector spinae muscles symmetrically.</p>
+              </div>
+              <div class="probe-foot-tag text-[#b5422c] pt-3 mt-3 border-t border-[#201814]/8" data-zh="脊柱夹脊 · 对称平衡">PARASPINAL · SYMMETRIC CARE</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 04: Rehabilitation & Sculpting Before/After Outcomes
+         ===================================================================== -->
+    <section id="outcomes" class="py-20 sm:py-28 border-b border-[#201814]/10">
+      <div class="container-arch">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10 reveal-up">
+          <div class="lg:col-span-7">
+            <span class="mono-tag text-[#b5422c]">04 / REHABILITATION & POSTURE OUTCOMES</span>
+            <h2 class="serif-display section-h2 mt-3 m-0" data-zh-html="疼痛管理 · 深层松解 · 温热塑形，&lt;br /&gt;看得见的活动度与体态改善实证。">Visible Mobility & Contour Gains,<br />Verified Across Key Body Zones.</h2>
+          </div>
+          <p class="lg:col-span-5 text-sm text-[#5c4e45] leading-relaxed m-0" data-zh="围绕肩颈僵硬、活动受限、腰背慢性劳损与腰腹松弛等核心痛点，将每一次深层物理能量转化为可直观对比的活动度跃升与体态归正效果。">Combining deep myofascial release with endogenous thermal remodeling, MasAI delivers observable before-and-after improvements in shoulder range of motion, cervical alignment, and waistline contour.</p>
+        </div>
+
+        <!-- Symmetrical 6-Column Functional Efficacy Bar (Zero Orphan Wrap) -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-6 gap-2.5 mb-10 reveal-up">
+          <span class="efficacy-chip"><span class="h-2 w-2 rounded-full bg-[#b5422c] shrink-0"></span><span data-zh="富贵包平缓">Neck-Hump Relief</span></span>
+          <span class="efficacy-chip"><span class="h-2 w-2 rounded-full bg-[#b5422c] shrink-0"></span><span data-zh="肩周活动度改善">Shoulder Mobility</span></span>
+          <span class="efficacy-chip"><span class="h-2 w-2 rounded-full bg-[#b5422c] shrink-0"></span><span data-zh="腰肌劳损深层松解">Lumbar Release</span></span>
+          <span class="efficacy-chip"><span class="h-2 w-2 rounded-full bg-[#b5422c] shrink-0"></span><span data-zh="腰腹紧致塑形">Waist Sculpting</span></span>
+          <span class="efficacy-chip"><span class="h-2 w-2 rounded-full bg-[#b5422c] shrink-0"></span><span data-zh="腹部暖通调理">Core Warmth</span></span>
+          <span class="efficacy-chip"><span class="h-2 w-2 rounded-full bg-[#b5422c] shrink-0"></span><span data-zh="舒压助眠养护">Deep Sleep Care</span></span>
+        </div>
+
+        <!-- Interactive Before/After Studio Showcase Card -->
+        <div class="spotlight-card p-6 sm:p-10 reveal-up">
+          <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-4 pb-6 mb-8 border-b border-[#201814]/10">
+            <div>
+              <span class="mono-tag text-[#b5422c]" data-zh="INTERACTIVE COMPARISON · 调理前后状态实证">INTERACTIVE BEFORE / AFTER COMPARISON</span>
+              <h3 class="serif-display text-2xl sm:text-[1.75rem] mt-1 m-0" data-zh="左右拖动对比滑杆，直观检视关节松解与轮廓紧致变化">Drag the Slider to Compare Joint Release &amp; Contour Refinement</h3>
+            </div>
+            <div class="flex flex-wrap sm:flex-nowrap gap-2 shrink-0" role="tablist" aria-label="Switch rehabilitation outcome cases" data-zh-aria="康复效果案例切换">
+              <button type="button" class="filter-pill rehab-tab-btn active" data-rehab-idx="0" data-zh="01 背部松解与摸脊活动度">01 Shoulder ROM</button>
+              <button type="button" class="filter-pill rehab-tab-btn" data-rehab-idx="1" data-zh="02 富贵包平缓与颈姿归正">02 Neck &amp; Posture</button>
+              <button type="button" class="filter-pill rehab-tab-btn" data-rehab-idx="2" data-zh="03 腰腹温热塑形对比">03 Waist Sculpting</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <!-- Left: Pixel-Aligned Warm Sanctuary Before/After Wipe Stage -->
+            <div class="lg:col-span-6">
+              <div id="rehab-compare" class="rehab-compare-stage">
+                <img
+                  id="rehab-after-img"
+                  src="./public/assets/rehab/rehab-01-after.jpg"
+                  alt="After MasAI protocol: leveled shoulders and smooth mid-scapula hand reach"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  class="rehab-img-layer"
+                />
+                <div class="rehab-before-wrap">
+                  <img
+                    id="rehab-before-img"
+                    src="./public/assets/rehab/rehab-01-before.jpg"
+                    alt="Before MasAI session: restricted behind-the-back shoulder reach and elevated right shoulder tension"
+                    width="1200"
+                    height="900"
+                    loading="lazy"
+                    class="rehab-img-layer"
+                  />
+                </div>
+
+                <span class="rehab-badge-before" data-zh="调理前 · BEFORE">BEFORE</span>
+                <span class="rehab-badge-after" data-zh="调理后 · AFTER">AFTER</span>
+
+                <div class="rehab-divider" aria-hidden="true">
+                  <div class="rehab-handle">◀┃▶</div>
+                </div>
+
+                <input
+                  id="rehab-slider"
+                  type="range"
+                  min="4"
+                  max="96"
+                  value="50"
+                  aria-label="Compare before and after recovery results" data-zh-aria="对比调理前后康复效果"
+                  class="rehab-range-sr"
+                />
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2 mt-3 px-1">
+                <span class="mono-tag text-[11px] text-[#8a7a6f]" data-zh="⇄ 按住画面左右拖动分界线实时对比">⇄ DRAG DIVIDER OR SELECT PRESET</span>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" class="angle-pill !border-[#201814]/15" data-wipe-set="88" data-zh="看调理前">Before</button>
+                  <button type="button" class="angle-pill active !border-[#201814]/15" data-wipe-set="50">50 / 50</button>
+                  <button type="button" class="angle-pill !border-[#201814]/15" data-wipe-set="12" data-zh="看调理后">After</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Functional Protocol, Physiological Mechanism & Quantified Deltas -->
+            <div class="lg:col-span-6 space-y-5">
+              <div>
+                <span id="rehab-tag" class="mono-tag text-[#b5422c] font-semibold">OUTCOME 01 · SHOULDER ROM & SCAPULAR RELEASE</span>
+                <h4 id="rehab-title" class="serif-display text-2xl sm:text-3xl mt-1.5 mb-2">Unlock Frozen Rotator Cuff & Trapezius Adhesion for Effortless Reach</h4>
+                <div id="rehab-protocol" class="text-xs font-mono text-[#5c4e45] py-1.5 px-3 rounded-lg bg-[#201814]/[0.045] inline-block">
+                  Effectors: Focused Shockwave + Bionic Finger ｜ Protocol: 6–7 Sessions
+                </div>
+              </div>
+
+              <p id="rehab-desc" class="text-sm text-[#5c4e45] leading-relaxed m-0">
+                Targeting restricted internal rotation and uneven tense shoulders, binocular 3D vision locates medial-scapular trigger points—converging focused shockwaves to dissolve deep adhesions before bionic acupressure restores smooth scapular glide.
+              </p>
+
+              <!-- 3 Quantified Functional Delta Cards -->
+              <div class="grid grid-cols-3 gap-3 pt-2">
+                <div class="rounded-2xl bg-[#f5efe6] border border-[#201814]/10 p-3.5">
+                  <div id="rehab-m1-val" class="serif-display text-xl sm:text-2xl text-[#b5422c] tabular">+14 cm</div>
+                  <div id="rehab-m1-lbl" class="text-[11px] text-[#6e5f55] mt-0.5">Spinal Reach Gain</div>
+                </div>
+                <div class="rounded-2xl bg-[#f5efe6] border border-[#201814]/10 p-3.5">
+                  <div id="rehab-m2-val" class="serif-display text-xl sm:text-2xl text-[#201814] tabular">+36°</div>
+                  <div id="rehab-m2-lbl" class="text-[11px] text-[#6e5f55] mt-0.5">Internal Rotation Gain</div>
+                </div>
+                <div class="rounded-2xl bg-[#f5efe6] border border-[#201814]/10 p-3.5">
+                  <div id="rehab-m3-val" class="serif-display text-xl sm:text-2xl text-[#201814] tabular">-42%</div>
+                  <div id="rehab-m3-lbl" class="text-[11px] text-[#6e5f55] mt-0.5">Resting Trapezius Tension</div>
+                </div>
+              </div>
+
+              <!-- Digital Health Twin Score Bar -->
+              <div class="rounded-2xl bg-[#201814]/[0.035] border border-[#201814]/10 p-4 flex flex-wrap items-center justify-between gap-4">
+                <div class="flex items-center gap-5">
+                  <div>
+                    <div class="text-[11px] text-[#8a7a6f]" data-zh="初次扫描体态分">Initial Scan Score</div>
+                    <div id="rehab-score-before" class="serif-display text-2xl text-[#6e5f55] tabular">61</div>
+                  </div>
+                  <span class="text-[#b5422c] font-mono text-sm">───▶</span>
+                  <div>
+                    <div class="text-[11px] text-[#8a7a6f]" data-zh="周期调理后评分">Post-Protocol Score</div>
+                    <div class="serif-display text-3xl text-[#b5422c] tabular">
+                      <span id="rehab-score-after">89</span>
+                      <span class="text-xs font-sans ml-0.5" data-zh="分">/ 100</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="text-[11px] text-[#8a7a6f]" data-zh="*基于真实周期康复记录进行暖色美学视觉统一重制，个体效果因体质存在差异">*Studio visualization of real recovery records; individual results vary.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 05: Four Robot Series Matrix & Tranquil Sanctuary Environment
+         ===================================================================== -->
+    <section id="lineup" class="py-20 sm:py-28">
+      <div class="container-arch">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-12 reveal-up">
+          <div class="lg:col-span-7">
+            <span class="mono-tag text-[#b5422c]">05 / FOUR ROBOT SERIES & ENVIRONMENT</span>
+            <h2 class="serif-display section-h2 mt-3 m-0" data-zh-html="四大机器人硬件形态，&lt;br /&gt;适配从深度平躺理疗到日常轻享养护。">Four Embodied Robot Series,<br />Built for Every Wellness Space.</h2>
+          </div>
+          <p class="lg:col-span-5 text-sm text-[#5c4e45] leading-relaxed m-0" data-zh-html="依托同一套 MAS 超级智能体底层架构，轻松手构建了&lt;strong&gt;御匠、轻悦、怡居、智伴&lt;/strong&gt;四大硬件形态，以温润肤感材质与超静音力控融入静谧理疗空间与品质起居日常。">Built on the unified MAS Super-Agent architecture, MasAI spans four purpose-built robot series—<strong>Apex, Agile, Haven, and Care</strong>—blending sculptural travertine warmth into serene wellness spaces and homes.</p>
+        </div>
+
+        <!-- 4 Product Matrix Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-12 reveal-up">
+          <div class="spotlight-card p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="mono-tag text-[#b5422c] font-semibold" data-zh="SERIES 01 · 旗舰立式">SERIES 01 · FLAGSHIP</span>
+                <span class="mono-tag text-[10px] px-2 py-0.5 rounded-full bg-[#201814] text-white shrink-0" data-zh="主力机型">FLAGSHIP</span>
+              </div>
+              <h3 class="serif-display text-2xl mb-2" data-zh="御匠系列">Apex Series</h3>
+              <p class="text-xs text-[#5c4e45] leading-relaxed" data-zh="全功能深度理疗旗舰。完整搭载双目 3D 热成像、六轴柔顺力控臂、13.3&quot; 经络触控台与全套八大物理能量快换模块。">Full-capability standing physiotherapy flagship equipped with binocular 3D thermography, 6-DOF compliant arm, 13.3" meridian console, and all 8 physical energy modules.</p>
+            </div>
+            <div class="probe-foot-tag text-[#8a7a6f] pt-4 mt-4 border-t border-[#201814]/10" data-zh="功能定位：平躺全身深层复合理疗">PRONE &amp; SUPINE FULL-BODY</div>
+          </div>
+
+          <div class="spotlight-card p-6 flex flex-col justify-between">
+            <div>
+              <div class="mono-tag text-[#b5422c] font-semibold mb-3" data-zh="SERIES 02 · 敏捷轻享">SERIES 02 · SEATED EXPRESS</div>
+              <h3 class="serif-display text-2xl mb-2" data-zh="轻悦系列">Agile Series</h3>
+              <p class="text-xs text-[#5c4e45] leading-relaxed" data-zh="坐姿轻按与局部高频舒缓形态。无需更衣平躺，15–20 分钟精准释放颈、肩、背紧绷疲劳，贴合快节奏日常。">Seated ergonomic form factor requiring no outfit change or lying down—releasing neck, shoulder, and upper-back tension in 15–20 minutes.</p>
+            </div>
+            <div class="probe-foot-tag text-[#8a7a6f] pt-4 mt-4 border-t border-[#201814]/10" data-zh="功能定位：15 分钟免更衣坐姿快充">15-MIN SEATED NECK &amp; BACK</div>
+          </div>
+
+          <div class="spotlight-card p-6 flex flex-col justify-between">
+            <div>
+              <div class="mono-tag text-[#b5422c] font-semibold mb-3" data-zh="SERIES 03 · 私享空间">SERIES 03 · HOME SANCTUARY</div>
+              <h3 class="serif-display text-2xl mb-2" data-zh="怡居系列">Haven Series</h3>
+              <p class="text-xs text-[#5c4e45] leading-relaxed" data-zh="温润家具化工业设计，超静音关节驱动与家庭多成员云端健康档案独立记忆，让大师级理疗融入起居日常。">Furniture-grade acoustic industrial design with whisper-quiet motors and multi-member cloud health profiles for effortless home recovery.</p>
+            </div>
+            <div class="probe-foot-tag text-[#8a7a6f] pt-4 mt-4 border-t border-[#201814]/10" data-zh="功能定位：超静音多成员居家私享">QUIET MULTI-USER HOME</div>
+          </div>
+
+          <div class="spotlight-card p-6 flex flex-col justify-between">
+            <div>
+              <div class="mono-tag text-[#b5422c] font-semibold mb-3" data-zh="SERIES 04 · 主动康养">SERIES 04 · GENTLE CARE</div>
+              <h3 class="serif-display text-2xl mb-2" data-zh="智伴系列">Care Series</h3>
+              <p class="text-xs text-[#5c4e45] leading-relaxed" data-zh="针对慢痛养护与运动后机能恢复调校更柔和的力控包络线，支持自然语音交互与长期体征趋势守护。">Tuned with softer force-control envelopes for chronic soreness and post-exercise recovery, featuring natural voice interaction and long-term trend tracking.</p>
+            </div>
+            <div class="probe-foot-tag text-[#8a7a6f] pt-4 mt-4 border-t border-[#201814]/10" data-zh="功能定位：柔和力控慢痛与运动养护">GENTLE CHRONIC &amp; SPORT</div>
+          </div>
+        </div>
+
+        <!-- Asymmetric Exterior + Interior Sanctuary Gallery -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 reveal-up">
+          <div class="lg:col-span-7 relative rounded-[28px] overflow-hidden border border-[#201814]/15 shadow-2xl">
+            <img
+              src="./public/assets/storefront-flagship.jpg"
+              alt="MasAI Robotics warm travertine wellness sanctuary exterior" data-zh-alt="MasAI 轻松手现代东方洞石康养美学空间外观"
+              width="1672"
+              height="941"
+              loading="lazy"
+              class="w-full h-[360px] sm:h-[440px] object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#13100e]/85 via-[#13100e]/20 to-transparent flex flex-col justify-end p-6 sm:p-9 text-[#f5efe7]">
+              <span class="mono-tag text-[#d6b289]" data-zh="AESTHETIC DESIGN · 现代东方康养美学设计">AESTHETIC DESIGN · WARM TRAVERTINE ARCHITECTURE</span>
+              <h3 class="serif-display text-2xl sm:text-3xl mt-1.5 m-0" data-zh="以温暖光线与自然材质，消解科技与身体的距离">Warm Travertine &amp; Soft Light Dissolve the Coldness of Machinery</h3>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 relative rounded-[28px] overflow-hidden border border-[#201814]/15 shadow-xl bg-[#1c1714]">
+            <img
+              src="./public/assets/sanctuary-interior.jpg"
+              alt="MasAI Robotics 2700K warm immersive treatment cabin interior" data-zh-alt="MasAI 轻松手 2700K 五感沉浸理疗内舱环境"
+              width="1408"
+              height="768"
+              loading="lazy"
+              class="w-full h-[360px] sm:h-[440px] object-cover"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#13100e]/88 via-[#13100e]/25 to-transparent flex flex-col justify-end p-6 sm:p-8 text-[#f5efe7]">
+              <span class="mono-tag text-[#d6b289]" data-zh="CABIN EXPERIENCE · 2700K 五感沉浸理疗环境">CABIN EXPERIENCE · 2700K FIVE-SENSE IMMERSION</span>
+              <p class="text-xs sm:text-sm text-[#f5efe7]/85 mt-1.5 mb-4 leading-relaxed" data-zh="圆弧洞石肌理、胡桃原木格栅与人体工学理疗床协同低噪柔顺运动，让每一次深层松解都成为身心入静之旅。">Curved travertine walls, walnut louvers, and an ergonomic treatment table harmonize with MasAI's whisper-quiet motion for restorative calm.</p>
+              <button type="button" data-open-video class="btn-primary !bg-[#d6b289] !text-[#14110f] self-start !py-2 !px-4 !text-xs">
+                <span data-zh="▶ 播放真机工作实拍影像">▶ Play Live Robot Footage</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 06 (DARK CINEMA): Balanced Two-Column Safety & Spec Sheet
+         ===================================================================== -->
+    <section id="specs" class="section-obsidian">
+      <div class="container-arch">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch reveal-up">
+          <!-- Left: Digital Health Archive & Safety Architecture (Height-Balanced) -->
+          <div class="lg:col-span-5 flex flex-col justify-between gap-6">
+            <div>
+              <span class="mono-tag text-[#d6b289]">06 / TECHNICAL SPECIFICATIONS & SAFETY</span>
+              <h2 class="serif-display section-h2 mt-3 text-[#f5efe7]" data-zh-html="外科级工程严谨度，&lt;br /&gt;守护每一克触达力道。">Surgical-Grade Rigor,<br />Guarding Every Gram.</h2>
+              <p class="text-sm text-[#a79a8e] mt-3 leading-relaxed m-0" data-zh="从多维力矩传感器毫秒级监测，到机身 13.3&quot; 经络触控屏与个人数字健康档案实时同步，MasAI 将每一次理疗沉淀为可追溯、自进化的终身健康模型。">From millisecond multi-axis torque monitoring to live sync between the 13.3" meridian console and personal digital health archive, MasAI turns every session into a traceable wellness record.</p>
+            </div>
+
+            <div class="obsidian-card p-6 space-y-4">
+              <div class="mono-tag text-[#d6b289]" data-zh="TRIPLE-LAYER SAFETY · 三重立体安全防护">TRIPLE-LAYER SAFETY ARCHITECTURE</div>
+              <div class="space-y-3.5 text-xs text-[#a79a8e]">
+                <div>
+                  <strong class="text-[#f5efe7] block mb-0.5" data-zh="01 · 高灵敏力控软限位与碰撞瞬停">01 · Millisecond Torque Retreat &amp; Instant Stop</strong>
+                  <span data-zh="关节内置高敏力矩反馈，遇突发体位大幅变动或异常阻力毫秒级柔顺退让并停机保护。">Joint torque sensors detect sudden posture shifts or abnormal resistance in milliseconds, smoothly yielding and halting motion.</span>
+                </div>
+                <div>
+                  <strong class="text-[#f5efe7] block mb-0.5" data-zh="02 · 表皮双路智能温控保护（≤42°C）">02 · Dual-Channel Skin Thermal Guard (≤42°C)</strong>
+                  <span data-zh="射频与温灸工作时实时监测表皮热感，杜绝局部过热，温润透达深层而不伤娇嫩表皮。">Continuously monitors surface skin temperature during RF and moxibustion sessions to prevent overheating while warming deep tissue.</span>
+                </div>
+                <div>
+                  <strong class="text-[#f5efe7] block mb-0.5" data-zh="03 · 机身独立物理红宝石急停开关">03 · Independent Hardware Ruby Emergency Stop</strong>
+                  <span data-zh="硬件级独立安全回路置于机身胸前醒目位置，一键瞬时切断机械臂动力输出。">Dedicated hardware-level safety circuit on the front chest cuts robotic arm actuator power instantaneously with one press.</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Telemetry Benchmarks Strip Anchoring Left Column Flush with Right Spec Sheet -->
+            <div class="grid grid-cols-3 gap-3">
+              <div class="obsidian-card p-4 text-center">
+                <div class="serif-display text-xl sm:text-2xl text-[#d6b289] tabular">&lt;8ms</div>
+                <div class="text-[11px] text-[#a79a8e] mt-0.5" data-zh="力控闭环响应">Torque Loop</div>
+              </div>
+              <div class="obsidian-card p-4 text-center">
+                <div class="serif-display text-xl sm:text-2xl text-[#f5efe7] tabular">≤42°C</div>
+                <div class="text-[11px] text-[#a79a8e] mt-0.5" data-zh="表皮恒温上限">Skin Guard</div>
+              </div>
+              <div class="obsidian-card p-4 text-center">
+                <div class="serif-display text-xl sm:text-2xl text-[#f5efe7] tabular">OTA</div>
+                <div class="text-[11px] text-[#a79a8e] mt-0.5" data-zh="工艺持续进化">Cloud Craft</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Flagship Hardware Specification Sheet -->
+          <div class="lg:col-span-7 obsidian-card p-7 sm:p-10 flex flex-col justify-between">
+            <div class="flex items-center justify-between pb-4 mb-2 border-b border-white/12">
+              <span class="mono-tag text-[#d6b289]">MASAI GEN-III HARDWARE SPECIFICATION</span>
+              <span class="mono-tag text-[11px] text-[#a79a8e]" data-zh="御匠旗舰款基准参数">APEX FLAGSHIP BASELINE</span>
+            </div>
+
+            <div class="text-xs sm:text-sm">
+              <div class="spec-row">
+                <div class="text-[#a79a8e] font-medium" data-zh="机械执行系统">Kinematic Actuator</div>
+                <div class="text-[#f5efe7]" data-zh="6 自由度（6-DOF）仿生柔顺协作机械臂 · 动态呼吸起伏恒力跟随">6-DOF bionic compliant collaborative robotic arm · Dynamic breathing-motion constant-force tracking</div>
+              </div>
+              <div class="spec-row">
+                <div class="text-[#a79a8e] font-medium" data-zh="多模态感知模组">Multimodal Perception</div>
+                <div class="text-[#f5efe7]" data-zh="双目高精度 3D 深度视觉相机 + 高清红外热成像传感器 + 高分辨仿生视触觉传感阵列">Binocular high-precision 3D depth vision camera + HD infrared thermal sensor + high-resolution bionic visuotactile array</div>
+              </div>
+              <div class="spec-row">
+                <div class="text-[#a79a8e] font-medium" data-zh="模块化快换探头">Modular Effectors</div>
+                <div class="text-[#f5efe7]" data-zh="标配八维快换接口：超玛吉 RF、聚焦磁震波、动态负压、仿生智慧指、超声波、恒力筋膜头、原木艾灸、脊柱双叉头">8 quick-swap physical energy heads: Thermal RF, Focused Shockwave, Dynamic Vacuum, Bionic Finger, Ultrasound, Percussion, Walnut Moxa, Dual-Spine Fork</div>
+              </div>
+              <div class="spec-row">
+                <div class="text-[#a79a8e] font-medium" data-zh="人机交互终端">Human-Machine UI</div>
+                <div class="text-[#f5efe7]" data-zh="背部 13.3 英寸高清倾角经络触控屏 + 机身环绕点阵呼吸状态灯 + 个人云端数字健康档案">Rear 13.3-inch tilted HD meridian touch console + ambient dot-matrix breathing LED array + cloud digital health archive</div>
+              </div>
+              <div class="spec-row">
+                <div class="text-[#a79a8e] font-medium" data-zh="智能体算法平台">Embodied AI Engine</div>
+                <div class="text-[#f5efe7]" data-zh="MAS 超级智能体（AIGA 个体化路径规划大模型 · 支持理疗工艺包云端 OTA 持续进化）">MAS Embodied Super-Agent (AIGA personalized trajectory planning model · Cloud OTA therapeutic craft updates)</div>
+              </div>
+              <div class="spec-row">
+                <div class="text-[#a79a8e] font-medium" data-zh="移动底盘与外观材质">Chassis &amp; Materials</div>
+                <div class="text-[#f5efe7]" data-zh="四足流线静音万向脚轮底座 · 肤感哑光暖瓷高分子外壳 · 双侧阳极氧化铝人体工学扶手">Quad-leg silent omnidirectional caster base · Soft-touch matte warm ceramic-polymer shell · Anodized aluminum side handles</div>
+              </div>
+              <div class="spec-row !border-b-0 !pb-0">
+                <div class="text-[#a79a8e] font-medium" data-zh="适用理疗区域">Target Body Zones</div>
+                <div class="text-[#f5efe7]" data-zh="肩颈斜方肌、富贵包、全背膀胱经/竖脊肌、腰腹核心塑形区、臀腿运动肌群">Cervical &amp; trapezius, C7 neck hump, paraspinal &amp; erector spinae, waist &amp; core sculpting zone, glutes &amp; lower-limb muscle groups</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 07: Pure Robot Demo Reservation & Technical Whitepaper
+         ===================================================================== -->
+    <section id="experience" class="py-20 sm:py-28">
+      <div class="container-arch">
+        <div class="spotlight-card p-8 sm:p-14">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div class="lg:col-span-5 space-y-5">
+              <span class="mono-tag text-[#b5422c]">07 / BOOK A LIVE ROBOT SESSION</span>
+              <h2 class="serif-display section-h2 m-0" data-zh-html="亲身感受一次微米级温润力控，&lt;br /&gt;胜过千言万语。">Experience Warm Force<br />Control in Person.</h2>
+              <p class="text-sm text-[#5c4e45] leading-relaxed" data-zh="欢迎预约真机实测体验，亲身感受 3D 红外热成像体态扫描、六轴柔顺恒力跟随与八大模块化物理探头的深层松解魅力，或申领完整版《MasAI 机器人功能与技术规格白皮书》。">Reserve a private hands-on session to experience binocular 3D thermal posture scanning, 6-axis compliant force control, and all eight modular energy effectors—or request the complete MasAI Technical &amp; Functional Whitepaper.</p>
+
+              <div class="space-y-3 pt-3 border-t border-[#201814]/10 text-xs text-[#5c4e45]">
+                <div data-zh-html="&lt;strong class=&quot;text-[#201814]&quot;&gt;研发与真机品鉴中心：&lt;/strong&gt;深圳 · 北京 · 秦皇岛"><strong class="text-[#201814]">Experience Centers:</strong> Shenzhen · Beijing · Qinhuangdao</div>
+                <div data-zh-html="&lt;strong class=&quot;text-[#201814]&quot;&gt;品鉴实测内容：&lt;/strong&gt;3D 热感体态扫描 · 八维探头实机体验 · 个人数字健康评估报告"><strong class="text-[#201814]">Session Includes:</strong> 3D Thermal Scan · Dual-Energy Trial · Digital Health Report</div>
+                <div data-zh-html="&lt;strong class=&quot;text-[#201814]&quot;&gt;安全防护基准：&lt;/strong&gt;三重硬件级力矩退让瞬停 · ≤42°C 表皮双路恒温守护"><strong class="text-[#201814]">Safety Standard:</strong> Triple Hardware Force & ≤42°C Skin Thermal Protection</div>
+              </div>
+            </div>
+
+            <form id="experience-form" class="lg:col-span-7 space-y-4">
+              <div>
+                <div class="text-xs font-medium text-[#5c4e45] mb-2" data-zh="您希望重点体验的机器人功能（可多选）：">Select Functions You Wish to Experience (Multiple Allowed):</div>
+                <div class="flex flex-wrap gap-2">
+                  <button type="button" class="filter-pill intent-chip active" data-zh="肩颈腰背磁震波深层松解">Shockwave Spine Release</button>
+                  <button type="button" class="filter-pill intent-chip" data-zh="45°C 超玛吉腰腹温热塑形">45°C Thermal RF Sculpting</button>
+                  <button type="button" class="filter-pill intent-chip" data-zh="3D 红外热成像体态扫描">3D Thermal Posture Scan</button>
+                  <button type="button" class="filter-pill intent-chip" data-zh="获取《产品功能与技术白皮书》">Technical Whitepaper PDF</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div>
+                  <label for="f-name" class="block text-xs font-medium text-[#5c4e45] mb-1" data-zh="您的称呼 *">Your Name *</label>
+                  <input id="f-name" name="name" type="text" required placeholder="e.g., Alex Chen" data-zh-placeholder="例如：陈先生 / 林女士" class="block w-full h-12 px-4 rounded-xl border border-[#201814]/15 bg-white/80 text-sm outline-none focus:border-[#b5422c]" />
+                </div>
+                <div>
+                  <label for="f-phone" class="block text-xs font-medium text-[#5c4e45] mb-1" data-zh="联系电话 / 微信 *">Phone / WeChat / Email *</label>
+                  <input id="f-phone" name="phone" type="text" required placeholder="+86 138 **** **** or email" data-zh-placeholder="138 **** ****" class="block w-full h-12 px-4 rounded-xl border border-[#201814]/15 bg-white/80 text-sm outline-none focus:border-[#b5422c]" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="f-city" class="block text-xs font-medium text-[#5c4e45] mb-1" data-zh="所在城市">Preferred City</label>
+                  <input id="f-city" name="city" type="text" placeholder="e.g., Shenzhen / Beijing / Shanghai" data-zh-placeholder="例如：深圳 / 北京 / 上海" class="block w-full h-12 px-4 rounded-xl border border-[#201814]/15 bg-white/80 text-sm outline-none focus:border-[#b5422c]" />
+                </div>
+                <div>
+                  <label for="f-series" class="block text-xs font-medium text-[#5c4e45] mb-1" data-zh="重点关注的机器人系列">Robot Series of Interest</label>
+                  <select id="f-series" name="series" class="block w-full h-12 px-4 rounded-xl border border-[#201814]/15 bg-white/80 text-sm outline-none focus:border-[#b5422c]">
+                    <option data-zh="御匠系列（立式全功能深度理疗旗舰）">Apex Series — Standing Flagship</option>
+                    <option data-zh="轻悦系列（坐姿免更衣颈肩背快充）">Agile Series — Seated Express</option>
+                    <option data-zh="怡居系列（超静音家庭日常私享款）">Haven Series — Home Sanctuary</option>
+                    <option data-zh="智伴系列（慢痛养护与运动机能恢复）">Care Series — Gentle Recovery</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="pt-2 flex flex-wrap items-center justify-between gap-4">
+                <button type="submit" class="btn-primary magnetic-btn">
+                  <span data-zh="提交真机体验预约">Reserve Live Demo Session</span>
+                  <span aria-hidden="true">→</span>
+                </button>
+                <span class="text-xs text-[#8a7a6f]" data-zh="专属产品工程师 1 对 1 安排实机演示时段">1-on-1 private session scheduled by our product specialist</span>
+              </div>
+
+              <div id="form-feedback" role="status" class="hidden mt-4 p-4 rounded-xl bg-[#b5422c]/10 border border-[#b5422c]/30 text-xs text-[#201814] leading-relaxed"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Architectural Footer -->
+  <footer class="border-t border-[#201814]/12 py-12 bg-[#efe8dc]/60">
+    <div class="container-arch flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 text-xs text-[#6e5f55]">
+      <div>
+        <div class="text-sm font-semibold text-[#201814]" data-zh="MasAI 轻松手 · 深圳市轻松手机器人有限公司">MasAI Robotics · Embodied AI Physiotherapy Systems</div>
+        <div class="mt-1" data-zh="科技赋能健康 · AI 智享未来 ｜ 本产品为智能健康理疗设备，不替代医疗诊断与治疗">Technology Empowering Wellness · Intelligent Wellness Device (Not a Substitute for Medical Diagnosis)</div>
+      </div>
+      <div class="mono-tag text-[11px]">
+        <span>© 2026 MASAI ROBOTICS. ALL RIGHTS RESERVED.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Real Product Video Cinema Modal -->
+  <div id="video-modal" class="video-modal" role="dialog" aria-modal="true" aria-label="MasAI Robotics Live Action Video" data-zh-aria="MasAI 轻松手机器人真机实拍视频">
+    <div class="relative w-full max-w-4xl rounded-2xl overflow-hidden bg-black border border-white/15 shadow-2xl">
+      <div class="flex items-center justify-between px-5 py-3 bg-[#14110f] text-[#f5efe7] text-xs">
+        <span class="mono-tag" data-zh="MASAI ROBOTICS · 真机理疗实拍演示">MASAI ROBOTICS · LIVE ROBOT SESSION FOOTAGE</span>
+        <button type="button" data-close-video class="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-white cursor-pointer border-0" data-zh="关闭 ✕">Close ✕</button>
+      </div>
+      <video
+        id="modal-video-player"
+        src="./public/assets/masai-showcase.mp4"
+        controls
+        playsinline
+        preload="none"
+        class="w-full max-h-[75vh] block bg-black"
+      ></video>
+    </div>
+  </div>
+
+  <!-- Lenis Smooth Scroll + GSAP & ScrollTrigger Choreography -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./scripts/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://masai-robot.example.com/sitemap.xml
